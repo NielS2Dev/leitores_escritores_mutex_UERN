@@ -56,7 +56,7 @@ void mostrar_intro() {
     printf(YELLOW "Alunos:\n");
     printf(RESET "- Antoniel\n");
     printf("- Geovanne\n");
-    printf("- Sayna\n");
+    printf("- Sayan\n");
     printf("\n");
     printf(MAGENTA "Pressione [ENTER] para iniciar a execucao..." RESET);
     getchar(); 
